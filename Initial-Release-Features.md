@@ -3,6 +3,13 @@
 * List all the repositories associated with the current user and all their organizations
 * Search for repositories
 
+## News
+
+* View the default feed
+* View an organization's feed
+* View a user's feed
+* View a repository's news feed
+
 ## Issues
 
 * Issue Dashboard with swiping between pages
@@ -39,7 +46,6 @@
 * Delete your own Gists
 * Star a Gist
 * Comment on a Gist
-* Open a Gist by name/id
 * Open a random Gist
 * Create a new Gist
 * View a file in a Gist
