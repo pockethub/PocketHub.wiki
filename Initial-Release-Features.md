@@ -5,12 +5,13 @@
 
 ## Issues
 
-* Issue Dashboard with swiping
+* Issue Dashboard with swiping between pages
   * Watched
   * Assigned
   * Created
   * Mentioned
-* View open issues for a selected repository
+* View open/closed issues for a selected repository
+* Search issues in a repository
 * View an issue
 * Update an issue query
   * Labels
@@ -27,7 +28,6 @@
   * Assignee
   * Milestone
   * Labels
-* Beam currently viewed issue between phones
 
 ## Gists
 
