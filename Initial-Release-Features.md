@@ -8,7 +8,7 @@
 * View the default feed
 * View an organization's feed
 * View a user's feed
-* View a repository's news feed
+* View a repository's feed
 
 ## Issues
 
