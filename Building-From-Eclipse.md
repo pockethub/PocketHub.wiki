@@ -18,5 +18,8 @@ The GitHub Android app can be build by a simple running of `mvn clean install` f
   * Clone the [ActionBarSherlock](https://github.com/JakeWharton/ActionBarSherlock) repository
     * Checkout tag `4.1.0`
     * Import the `library` folder as an Android project named `ActionBarSherlock`
+  * Clone the [wishlish](https://github.com/kevinsawicki/wishlist) repository
+    * Checkout tag `0.1`
+    * Import the `lib` folder as an Android project named `wishlist`
 
 The `com.github.mobile` project should now build and be launchable and with no error markers.  If you still see error markers try running the `Project > Clean...` menu and/or restart Eclipse.
