@@ -9,7 +9,7 @@ The GitHub Android app can be build by a simple running of `mvn clean install` f
     * [http-request 2.0](http://search.maven.org/remotecontent?filepath=com/github/kevinsawicki/http-request/2.0/http-request-2.0.jar)
     * [javax.inject 1](http://search.maven.org/remotecontent?filepath=javax/inject/javax.inject/1/javax.inject-1.jar)
     * [junit 4.8.2](http://search.maven.org/remotecontent?filepath=junit/junit/4.8.2/junit-4.8.2.jar)
-    * [GitHub Java API 2.0.2](http://search.maven.org/remotecontent?filepath=org/eclipse/mylyn/github/org.eclipse.egit.github.core/2.0.2/org.eclipse.egit.github.core-2.0.2.jar)
+    * [GitHub Java API 2.0.3](http://search.maven.org/remotecontent?filepath=org/eclipse/mylyn/github/org.eclipse.egit.github.core/2.0.3/org.eclipse.egit.github.core-2.0.3.jar)
     * [roboguice 2.0](http://search.maven.org/remotecontent?filepath=org/roboguice/roboguice/2.0/roboguice-2.0.jar)
     * [roboguice-sherlock 1.4](http://search.maven.org/remotecontent?filepath=com/github/rtyley/roboguice-sherlock/1.4/roboguice-sherlock-1.4.jar)
   * Clone the [Android-ViewPagerIndicator](https://github.com/jakewharton/android-viewpagerindicator) repository
