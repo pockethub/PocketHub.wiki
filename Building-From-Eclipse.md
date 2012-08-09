@@ -22,4 +22,6 @@ The GitHub Android app can be build by a simple running of `mvn clean install` f
     * Checkout tag `0.1`
     * Import the `lib` folder as an Android project named `wishlist`
 
+  * Update the `android.library.reference.*` paths in the `app/project.properties` file.  **Note:** this is only required if the relative paths are different than the default values which is dependent on where you've cloned the library repositories relative to the GitHub Android repository.
+
 The `com.github.mobile` project should now build and be launchable and with no error markers.  If you still see error markers try running the `Project > Clean...` menu and/or restart Eclipse.
