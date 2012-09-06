@@ -19,7 +19,7 @@ The GitHub Android app can be build by a simple running of `mvn clean install` f
     * Checkout tag `4.1.0`
     * Import the `library` folder as an Android project named `ActionBarSherlock`
   * Clone the [wishlist](https://github.com/kevinsawicki/wishlist) repository
-    * Checkout tag `0.1`
+    * Checkout tag `0.4`
     * Import the `lib` folder as an Android project named `wishlist`
 
   * Update the `android.library.reference.*` paths in the `app/project.properties` file.  **Note:** this is only required if the relative paths are different than the default values which is dependent on where you've cloned the library repositories relative to the GitHub Android repository.
