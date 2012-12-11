@@ -9,7 +9,7 @@ The GitHub Android app can be build by a simple running of `mvn clean install` f
     * [http-request 3.0](http://search.maven.org/remotecontent?filepath=com/github/kevinsawicki/http-request/3.0/http-request-3.0.jar)
     * [javax.inject 1](http://search.maven.org/remotecontent?filepath=javax/inject/javax.inject/1/javax.inject-1.jar)
     * [junit 4.8.2](http://search.maven.org/remotecontent?filepath=junit/junit/4.8.2/junit-4.8.2.jar)
-    * [GitHub Java API 2.1.0](http://search.maven.org/remotecontent?filepath=org/eclipse/mylyn/github/org.eclipse.egit.github.core/2.1.0/org.eclipse.egit.github.core-2.1.0.jar)
+    * [GitHub Java API 2.1.2](http://search.maven.org/remotecontent?filepath=org/eclipse/mylyn/github/org.eclipse.egit.github.core/2.1.2/org.eclipse.egit.github.core-2.1.2.jar)
     * [roboguice 2.0](http://search.maven.org/remotecontent?filepath=org/roboguice/roboguice/2.0/roboguice-2.0.jar)
     * [roboguice-sherlock 1.4](http://search.maven.org/remotecontent?filepath=com/github/rtyley/roboguice-sherlock/1.4/roboguice-sherlock-1.4.jar)
   * Clone the [Android-ViewPagerIndicator](https://github.com/jakewharton/android-viewpagerindicator) repository
@@ -19,7 +19,7 @@ The GitHub Android app can be build by a simple running of `mvn clean install` f
     * Checkout tag `4.1.0`
     * Import the `library` folder as an Android project named `ActionBarSherlock`
   * Clone the [wishlist](https://github.com/kevinsawicki/wishlist) repository
-    * Checkout tag `0.6`
+    * Checkout tag `0.8`
     * Import the `lib` folder as an Android project named `wishlist`
 
   * Update the `android.library.reference.*` paths in the `app/project.properties` file.  **Note:** this is only required if the relative paths are different than the default values which is dependent on where you've cloned the library repositories relative to the GitHub Android repository.
