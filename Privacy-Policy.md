@@ -11,4 +11,4 @@ This online privacy policy applies only to information collected through our web
 If we decide to change our privacy policy, we will post those changes on this page.
 
 ## Contacting us
-If there are any questions regarding this privacy policy you may contact us by email: pockethubers@gmail.com
+If there are any questions regarding this privacy policy you may contact us by email: pockethub.app@gmail.com
